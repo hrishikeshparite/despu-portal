@@ -1,0 +1,15 @@
+{
+  "name": "DESPU Timetable Portal",
+  "short_name": "DESPU Timetable",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b91c1c",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
